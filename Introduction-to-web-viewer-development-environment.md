@@ -6,7 +6,8 @@ This is a build instruction for the thorvg web viewer.
 * The thorvg web viewer is working on the thorvg WebAssembly code.
 * We compile thorvg into WebAssembly using [Enscripten](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Emscripten).
 > Note: you could need to add one more path
-`$ export PATH={absolute path}/emsdk/upstream/bin:$PATH`
+>
+>`$ export PATH={absolute path}/emsdk/upstream/bin:$PATH`
 
 2. Build thorvg
 
