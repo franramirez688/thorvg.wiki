@@ -37,10 +37,10 @@ $ emrun --browser chrome(or firefox) ./index.html
 ```
 2. You can also check WebAssembly code on [ThorVG Viewer](https://github.com/Samsung/thorvg.viewer)
 ```
-# Clone ThorVG viewer
+# Clone ThorVG Viewer
 $ git clone https://github.com/Samsung/thorvg.viewer
 
-# Enter ThorVG viewer
+# Enter ThorVG Viewer
 $ cd ./thorvg.viewer
 
 # Copy ThorVG WebAssembly code build result
