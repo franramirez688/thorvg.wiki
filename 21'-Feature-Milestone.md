@@ -1,7 +1,7 @@
 **Picture**
-* Bitmap - [by May]
-* Png - [by May]
-* TVG (ThorVG binary format) - [by Sep]
+* Bitmap - [v0.1]
+* Png - [v0.1]
+* TVG (ThorVG binary format) - [by v0.5]
 
 **Maskings**
 * Alpha / Inverse Alpha - [by May]
