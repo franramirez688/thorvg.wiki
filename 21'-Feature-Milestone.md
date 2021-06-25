@@ -25,10 +25,12 @@
 * Unit Tests [v0.1] --- Delaying
 
 **Rive Animation (Collaboration)** 
+* https://rive.app
 * Support Rive Animation for Tizen [v0.7] --- Working
 * https://github.com/rive-app/rive-tizen
 
 **Tizen 6.5 (Collaboration)**
+* https://www.tizen.org
 * Support Tizen SVG Feature [v0.1] --- Completed
 * Support Tizen Vector Drawing Primitives [v0.5] --- Working
 
