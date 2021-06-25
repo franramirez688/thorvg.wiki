@@ -21,7 +21,7 @@
 
 **Community**
 * API Documentation [v0.1] --- Completed
-* www.thorvg.org official Site [v0.1] --- Completed
+* Official Site (www.thorvg.org) [v0.1] --- Completed
 * Unit Tests [v0.1] --- Delaying
 
 **Rive Animation (Collaboration)** 
