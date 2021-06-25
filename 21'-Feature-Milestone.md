@@ -1,3 +1,6 @@
+**SVG Spec**
+* Masking / ClipPath [v0.1] -- Completed
+
 **Pictures**
 * Bitmap [v0.1] --- Completed
 * Png [v0.1] --- Completed
