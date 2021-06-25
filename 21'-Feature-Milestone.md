@@ -26,7 +26,7 @@
 **Community**
 * API Documentation [v0.1] --- Completed
 * Official Site (www.thorvg.org) [v0.1] --- Completed
-* Unit Tests [v0.1] --- Delaying
+* Unit Tests [v0.1] --- Working-Delayed
 
 **Tizen 6.5 (Collabo - https://www.tizen.org)**
 * Support Tizen SVG Feature [v0.1] --- Completed
