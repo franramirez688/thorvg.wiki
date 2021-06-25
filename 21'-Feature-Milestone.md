@@ -28,7 +28,7 @@
 * Support Rive Animation for Tizen Port [v0.7] --- Working
 
 **Tizen 6.5 (Collaboration)**
-* Support Tizen SVG Feature [v1.0] --- Completed
+* Support Tizen SVG Feature [v0.1] --- Completed
 * Support Tizen Vector Drawing Primitives [v0.5] --- Working
 
 
