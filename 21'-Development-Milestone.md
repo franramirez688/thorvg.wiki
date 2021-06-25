@@ -1,14 +1,14 @@
 **SVG**
-* Masking / ClipPath [v0.1] -- Completed
+* _Masking / ClipPath [v0.1] -- Completed_
 * Embedding Images [v0.7] -- Pending
 
 **Pictures**
-* Bitmap [v0.1] --- Completed
-* Png [v0.1] --- Completed
+* _Bitmap [v0.1] --- Completed_
+* _Png [v0.1] --- Completed_
 * TVG (ThorVG Scene binary format) [v0.4] --- Working
 
 **Maskings**
-* Alpha / Inverse Alpha [v0.5] --- Completed
+* _Alpha / Inverse Alpha [v0.5] --- Completed_
 * Add / Subtract / Intersect / Difference [v0.5] --- Pending
 
 **Blendings**
@@ -24,12 +24,12 @@
 * Introduce to spec cover [v1.0] --- Pending
 
 **Community**
-* API Documentation [v0.1] --- Completed
-* Official Site (www.thorvg.org) [v0.1] --- Completed
+* _API Documentation [v0.1] --- Completed_
+* _Official Site (www.thorvg.org) [v0.1] --- Completed_
 * Unit Tests [v0.1] --- Working-Delayed
 
 **Tizen 6.5 (Collabo - https://www.tizen.org)**
-* Support Tizen SVG Feature [v0.1] --- Completed
+* _Support Tizen SVG Feature [v0.1] --- Completed_
 * Support Tizen Vector Drawing Primitives [v0.5] --- Working
 
 **Rive Animation (Collabo - https://rive.app)**
