@@ -1,30 +1,34 @@
 **Pictures**
-* Bitmap - [v0.1]  //Completed
-* Png - [v0.1]  //Completed
-* TVG (ThorVG Scene binary format) - [v0.4]  //Working
+* Bitmap [v0.1] --- Completed
+* Png [v0.1] --- Completed
+* TVG (ThorVG Scene binary format) [v0.4] --- Working
 
 **Maskings**
-* Alpha / Inverse Alpha - [v0.5]  //Completed
-* Add / Subtract / Intersect / Difference - [v0.5] //Pending
+* Alpha / Inverse Alpha [v0.5] --- Completed
+* Add / Subtract / Intersect / Difference [v0.5] --- Pending
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out - [v0.7]  //Pending
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.7] --- Pending
 
 **Filters**
-* Blur / Drop Shadow / Inner Shadow [v0.7]  //Pending
+* Blur / Drop Shadow / Inner Shadow [v0.7] --- Pending
 
 **SIMD Optimization**
-* Neon / AVX [by May]  //Pending
+* Neon / AVX [v0.7] --- Pending
 
 **Release v0.1**
-* API Documentation [by May]  //Completed
-* www.thorvg.org official Site [by May]  //Completed
-* Test Suites [by May]  //Working Delayed
+* API Documentation [v0.1] --- Completed
+* www.thorvg.org official Site [v0.1] --- Completed
+* Unit Tests [v0.1] --- Delaying
 
-**GL Backend Raster** [v1.0] //Pending
+**GL Raster** 
+* Introduce to spec cover [v1.0] --- Pending
 
-**Support Rive Animation Integration**  //Working
+**Rive Animation** 
+* Support Integration with Rive Community [v0.7] --- Working
 
-**Support Tizen 6.5 Integration**  //Working
+**Tizen 6.5 Integration**
+* Support for Tizen SVG Feature [v1.0] --- Completed
+* Support for Tizen Vector Primitives [v0.5] --- Working
 
 
