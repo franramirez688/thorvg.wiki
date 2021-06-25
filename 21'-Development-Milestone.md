@@ -23,7 +23,7 @@
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
 
-**Community**
+**Infra**
 * ~~API Documentation [v0.1] --- Completed~~
 * ~~Official Site (www.thorvg.org) [v0.1] --- Completed~~
 * Unit Tests [v0.1] --- Working-Delayed
