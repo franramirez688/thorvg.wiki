@@ -12,7 +12,7 @@
 * Add / Subtract / Intersect / Difference [v0.5] --- Pending
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.7] --- Pending
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.7] --- Working
 
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.7] --- Pending
