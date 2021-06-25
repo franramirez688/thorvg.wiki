@@ -1,3 +1,5 @@
+See Also: https://github.com/Samsung/thorvg/wiki/Release-Plan
+
 **Pictures**
 * Bitmap [v0.1] --- Completed
 * Png [v0.1] --- Completed
