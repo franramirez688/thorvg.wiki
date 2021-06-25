@@ -29,6 +29,6 @@
 
 **Tizen 6.5 (Collaboration)**
 * Support Tizen SVG Feature [v1.0] --- Completed
-* Support Tizen Vector Primitives [v0.5] --- Working
+* Support Tizen Vector Drawing Primitives [v0.5] --- Working
 
 
