@@ -25,7 +25,7 @@
 * Introduce to spec cover [v1.0] --- Pending
 
 **Rive Animation (Collaboration)** 
-* Support Tizen Integration with Rive Community [v0.7] --- Working
+* Support Rive Animation for Tizen Port [v0.7] --- Working
 
 **Tizen 6.5 (Collaboration)**
 * Support Tizen SVG Feature [v1.0] --- Completed
