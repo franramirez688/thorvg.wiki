@@ -13,16 +13,16 @@
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.7] --- Pending
 
-**SIMD Optimization**
+**Sw Raster**
 * Neon / AVX [v0.7] --- Pending
-
-**Release v0.1**
-* API Documentation [v0.1] --- Completed
-* www.thorvg.org official Site [v0.1] --- Completed
-* Unit Tests [v0.1] --- Delaying
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
+
+**Community**
+* API Documentation [v0.1] --- Completed
+* www.thorvg.org official Site [v0.1] --- Completed
+* Unit Tests [v0.1] --- Delaying
 
 **Rive Animation (Collaboration)** 
 * Support Rive Animation for Tizen Port [v0.7] --- Working
