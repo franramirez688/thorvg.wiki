@@ -1,4 +1,4 @@
-**SVG Spec**
+**SVG**
 * Masking / ClipPath [v0.1] -- Completed
 
 **Pictures**
