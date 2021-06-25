@@ -1,5 +1,6 @@
 **SVG**
 * Masking / ClipPath [v0.1] -- Completed
+* Embedding Images [v0.7] -- Pending
 
 **Pictures**
 * Bitmap [v0.1] --- Completed
