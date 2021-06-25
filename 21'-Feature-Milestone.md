@@ -24,11 +24,11 @@
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
 
-**Rive Animation** 
-* Support Integration with Rive Community [v0.7] --- Working
+**Rive Animation (Collaboration)** 
+* Support Tizen Integration with Rive Community [v0.7] --- Working
 
-**Tizen 6.5 Integration**
-* Support for Tizen SVG Feature [v1.0] --- Completed
-* Support for Tizen Vector Primitives [v0.5] --- Working
+**Tizen 6.5 (Collaboration)**
+* Support Tizen SVG Feature [v1.0] --- Completed
+* Support Tizen Vector Primitives [v0.5] --- Working
 
 
