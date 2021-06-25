@@ -1,27 +1,27 @@
 **Picture**
-* Bitmap - [v0.1]
-* Png - [v0.1]
-* TVG (ThorVG binary format) - [by v0.5]
+* Bitmap - [v0.1]  //Completed
+* Png - [v0.1]  //Completed
+* TVG (ThorVG Scene binary format) - [v0.4]  //Working
 
 **Maskings**
-* Alpha / Inverse Alpha - [by May]
-* Add / Substract / Intersect / Difference - [by May]
+* Alpha / Inverse Alpha - [v0.5]  //Completed
+* Add / Subtract / Intersect / Difference - [v0.5] //Pending
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out - [by May]
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out - [v0.7]  //Pending
 
 **Filters**
-* Blur / Drop Shadow / Inner Shadow [by May]
+* Blur / Drop Shadow / Inner Shadow [v0.7]  //Pending
 
-**SIMD Optimization **
-* Neon / AVX [by May]
+**SIMD Optimization**
+* Neon / AVX [by May]  //Pending
 
-** Release v0.1 **
-* API Documentation [by May]
-* Official Site [by May]
-* Test Suites [by May]
+**Release v0.1**
+* API Documentation [by May]  //Completed
+* www.thorvg.org official Site [by May]  //Completed
+* Test Suites [by May]  //Working Delayed
 
-** Support Rive Animation Integration **
+**Support Rive Animation Integration**
 
-** GL Backend Raster **
+**GL Backend Raster** [v1.0] //Pending
 
