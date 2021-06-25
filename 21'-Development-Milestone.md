@@ -5,7 +5,7 @@
 **Pictures**
 * ~~Bitmap [v0.1] --- Completed~~
 * ~~Png [v0.1] --- Completed~~
-* TVG (ThorVG Scene binary format) [v0.4] --- Working
+* TVG (ThorVG binary format) [v0.4] --- Working
 
 **Maskings**
 * ~~Alpha / Inverse Alpha [v0.5] --- Completed~~
