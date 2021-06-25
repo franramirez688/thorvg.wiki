@@ -1,4 +1,4 @@
-**Picture**
+**Pictures**
 * Bitmap - [v0.1]  //Completed
 * Png - [v0.1]  //Completed
 * TVG (ThorVG Scene binary format) - [v0.4]  //Working
