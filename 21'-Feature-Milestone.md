@@ -21,7 +21,9 @@
 * www.thorvg.org official Site [by May]  //Completed
 * Test Suites [by May]  //Working Delayed
 
-**Support Rive Animation Integration**
-
 **GL Backend Raster** [v1.0] //Pending
+
+**Support Rive Animation Integration**  //Working
+**Support Tizen 6.5 Integration **  //Working
+
 
