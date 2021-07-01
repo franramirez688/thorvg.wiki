@@ -25,7 +25,9 @@ ThorVG's github-action script is located in `{root}/.github/workflows/actions.ym
 
 Basically, it performs general build, example build, and unit test build.
 
-![](https://user-images.githubusercontent.com/7413838/105793078-d4e96f00-5fcb-11eb-8ae1-0122387c039d.png)
+<p align="center">
+  <img width="800" height="443" src="https://github.com/Samsung/thorvg/blob/master/res/thorvg_card2.png">
+</p>
 
 Each build is described in the `README.md`.
 
