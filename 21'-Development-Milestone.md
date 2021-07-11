@@ -1,12 +1,12 @@
 **SVG**
 * ~~Masking / ClipPath [v0.1] -- Completed~~
-* Embedding Images [v0.7] -- Working
+* ~~Embedding Images [v0.4] -- Completed~~
 
 **Pictures**
 * ~~Bitmap [v0.1] --- Completed~~
 * ~~Png [v0.1] --- Completed~~
 * TVG (ThorVG binary format) [v0.4] --- Working
-* Jpg [v0.7] --- Working
+* ~~Jpg [v0.4] --- Completed~~
 
 **Maskings**
 * ~~Alpha / Inverse Alpha [v0.5] --- Completed~~
