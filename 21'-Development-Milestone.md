@@ -27,7 +27,7 @@
 **Infra**
 * ~~API Documentation [v0.1] --- Completed~~
 * ~~Official Site (www.thorvg.org) [v0.1] --- Completed~~
-* ~~Unit Tests [v0.4] --- Completed~~
+* Unit Tests [v0.7] --- Working
 
 **Bindings** 
 * Release CAPIs [v0.7]
