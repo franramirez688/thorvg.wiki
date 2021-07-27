@@ -28,6 +28,7 @@
 * ~~API Documentation [v0.1] --- Completed~~
 * ~~Official Site (www.thorvg.org) [v0.1] --- Completed~~
 * ~~Unit Tests API Coverage 100% [v0.4] --- Completed~~
+* ~~Logging infra [v0.4] --- Completed~~
 * Unit Tests Line Coverage 80% [v0.7] --- Pending
 
 **Bindings** 
