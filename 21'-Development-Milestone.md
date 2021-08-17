@@ -19,7 +19,7 @@
 * Blur / Drop Shadow / Inner Shadow [v0.7] --- Pending
 
 **Sw Raster**
-* Neon / AVX [v0.7] --- Pending
+* Neon / AVX [v0.7] --- Working
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
