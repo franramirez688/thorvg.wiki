@@ -1,9 +1,9 @@
 This is a build instruction for parts of [ThorVG Viewer](https://github.com/Samsung/thorvg.viewer) working on ThorVG WebAssembly code.
 
 ### Generate WebAssembly code
-1. Setup [Enscripten](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Emscripten)
+1. Setup [Enscripten](https://emscripten.org/docs/getting_started/downloads.html)
 
-* We compile ThorVG to WebAssembly using [Enscripten](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Emscripten).
+* We compile ThorVG to [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly) using Enscripten.
 
 * You can find installation instructions from [Download and install](https://emscripten.org/docs/getting_started/downloads.html)
 > Note: you may need to add one more path.
