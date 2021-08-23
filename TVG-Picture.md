@@ -1,7 +1,6 @@
 * Tested on ThorVG v0.5
 
-![tvg_picture](https://user-images.githubusercontent.com/3711518/130417239-e2e22606-1bd8-4e95-81e9-292fde203d47.jpg)
-
+![tvg_picture](https://user-images.githubusercontent.com/3711518/130417437-5b2bc4ad-5a0b-4472-b624-198fc64edea8.jpg)
 
 Samples | SVG | TVG | TVG Compressed | Better?
 -- | -- | -- | -- | --
