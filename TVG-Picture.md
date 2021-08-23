@@ -1,3 +1,5 @@
+* Tested on ThorVG v0.5
+
 Samples | SVG | TVG | TVG Compressed | Better?
 -- | -- | -- | -- | --
 favorite_on | 1,034 | 510 | 461 | o
