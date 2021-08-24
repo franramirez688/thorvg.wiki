@@ -6,7 +6,7 @@
 * ~~Bitmap [v0.1] --- Completed~~
 * ~~Png [v0.1] --- Completed~~
 * ~~Jpg [v0.4] --- Completed~~
-* TVG (ThorVG binary format) [v0.4] --- Delayed, Working
+* ~~TVG (ThorVG binary format) [v0.4] --- Completed~~
 
 **Maskings**
 * ~~Alpha / Inverse Alpha [v0.5] --- Completed~~
@@ -33,6 +33,9 @@
 
 **Bindings** 
 * Release CAPIs [v0.7]
+
+**ThorVG Viewer**
+* Support TVG format import/export functions [v0.5] --- Working
 
 **Tizen 6.5 (Collabo - https://www.tizen.org)**
 * ~~Support Tizen SVG Feature [v0.1] --- Completed~~
