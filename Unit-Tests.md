@@ -10,4 +10,4 @@ sudo ninja install test coverage-html -C build
 ```
 
 Check the result:
-![](https://user-images.githubusercontent.com/71131832/130048812-d9e6e657-e5c9-4c58-bd2d-e4ddead05f6e.png)
+![](https://user-images.githubusercontent.com/67589014/131682338-ebdd486b-d4d7-4e6b-97be-59bafd780c7a.PNG)
