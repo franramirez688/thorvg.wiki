@@ -5,7 +5,7 @@ Install lcov and GenHtml(https://mesonbuild.com/Unit-tests.html#coverage)
 Run Test:
 
 ```
-meson . build -Dtests=true -Db_coverage=true -Dbindings='capi' -Dloaders='svg','png','jpg','tvg' -Dsavers='tvg'
+meson . build -Dtests=true -Db_coverage=true -Dbindings='capi' -Dloaders='svg','png','jpg','tvg_beta' -Dsavers='tvg_beta'
 sudo ninja install test coverage-html -C build
 ```
 
