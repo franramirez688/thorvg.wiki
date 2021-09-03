@@ -9,6 +9,6 @@ meson . build -Dtests=true -Db_coverage=true -Dbindings='capi' -Dloaders='svg','
 sudo ninja install test coverage-html -C build
 ```
 
-Check the result
+Check the result:
 ![](https://user-images.githubusercontent.com/71131832/131848097-6688978b-cddd-4701-b5d7-cfd7b149cfb3.png)
 Last Test: 02/Sep/2021
