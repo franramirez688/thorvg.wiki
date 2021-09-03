@@ -30,6 +30,7 @@
 * ~~Unit Tests API Coverage 100% [v0.4] --- Completed~~
 * ~~Logging infra [v0.4] --- Completed~~
 * ~~Unit Tests Line Coverage 80% [v0.7] --- Completed~~
+* A Unified functional test application [v0.6] --- Pending
 
 **Bindings** 
 * Release CAPIs [v0.7]
