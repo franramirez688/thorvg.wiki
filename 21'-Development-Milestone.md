@@ -46,7 +46,7 @@
 * https://github.com/rive-app/rive-tizen
 
 **Godot 4 (Collabo - https://godotengine.org)**
-* Use ThorVG instead of NanoSVG for importing SVGs --- Working
+* Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
 * https://github.com/godotengine/godot-proposals/issues/2912
 
 See Also: https://github.com/Samsung/thorvg/wiki/Release-Plan
