@@ -45,7 +45,7 @@
 * Support Rive Animation for Tizen [v0.7] --- Working
 * https://github.com/rive-app/rive-tizen
 
-**Godot 4 (Collabo - https://godotengine.org)**
+**Godot Engine 4 (Collabo - https://godotengine.org)**
 * Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
 * https://github.com/godotengine/godot-proposals/issues/2912
 
