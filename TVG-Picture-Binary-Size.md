@@ -40,7 +40,9 @@ Total Space Saving:
 
 ----------
 
-#file | SVG reduced* | TVG compressed | Space Saving [%]
+* Minified SVGs by https://www.svgminify.com/ or https://compress-or-die.com/ (min size selected)
+
+#file | SVG minified | TVG compressed | Space Saving [%]
 -- | -- | -- | -- 
 alphachannel.svg | 238 | 284 | -19.33
 bojo.svg | 702 | 673 | 4.13
@@ -69,8 +71,6 @@ tiger.svg | 72964 | 50622 | 30.62
 yadis.svg | 550 | 406 | 26.18
 yinyang.svg | 268 | 474 | -76.8
 Total | 240,713 | 138,710 | 42.38
-
-*SVG file size reduced using https://www.svgminify.com/ or https://compress-or-die.com/ (min size selected)
 
 Space Saving:
 * SVG reduced -> TVG Compressed: 42%
