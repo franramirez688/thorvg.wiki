@@ -72,6 +72,6 @@ yadis.svg | 550 | 406 | 26.18
 yinyang.svg | 268 | 474 | -76.8
 Total | 240,713 | 138,710 | 42.38
 
-Space Saving:
+Total Space Saving:
 * SVG reduced -> TVG Compressed: 42%
 
