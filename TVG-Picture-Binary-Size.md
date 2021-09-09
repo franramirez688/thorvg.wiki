@@ -68,6 +68,7 @@ samsung-galaxy-s.svg | 7153 | 5747 | 19.66
 tiger.svg | 72964 | 50622 | 30.62
 yadis.svg | 550 | 406 | 26.18
 yinyang.svg | 268 | 474 | -76.87
+Total | 501,989 | 163,751 | 138,642 | o
 
 *SVG file size reduced using https://www.svgminify.com/ or https://compress-or-die.com/ (min size selected)
 
