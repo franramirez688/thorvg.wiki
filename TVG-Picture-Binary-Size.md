@@ -42,7 +42,7 @@ Total Space Saving:
 
 * Minified SVGs by https://www.svgminify.com/ or https://compress-or-die.com/ (min size selected)
 
-#file | SVG minified | TVG compressed | Space Saving [%]
+Samples | SVG minified | TVG compressed | Space Saving [%]
 -- | -- | -- | -- 
 alphachannel.svg | 238 | 284 | -19.33
 bojo.svg | 702 | 673 | 4.13
