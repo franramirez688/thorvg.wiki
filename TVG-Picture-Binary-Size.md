@@ -33,7 +33,7 @@ open-clipart | 1,004 | 1,766 | 1,356 | x
 yinyang | 282 | 750 | 474 | x
 Total | 501,989 | 163,751 | 138,642 | o
 
-Space Saving:
+Total Space Saving:
 * SVG -> TVG: -67%
 * SVG -> TVG Compressed: -72%
 * TVG -> TVG Compressed: -15%
