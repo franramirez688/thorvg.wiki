@@ -73,5 +73,5 @@ yinyang.svg | 268 | 474 | -76.8
 Total | 240,713 | 138,710 | 42.38
 
 Total Space Saving:
-* SVG reduced -> TVG Compressed: 42%
+* SVG minified -> TVG Compressed: 42%
 
