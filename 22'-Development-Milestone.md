@@ -20,7 +20,7 @@
 * https://github.com/Samsung/thorvg/issues/34
 
 **Static JPG/PNG Loaders**
-https://github.com/Samsung/thorvg/issues/594
+* https://github.com/Samsung/thorvg/issues/594
 
 **TVG Customization**
 * Support Runtime Paints Customization Feature [?]
