@@ -1,14 +1,14 @@
 **Maskings**
-* Add / Subtract / Intersect / Difference [v0.x]
+* Add / Subtract / Intersect / Difference [v0.x] --- Pending
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x]
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
 
 **Filters**
-* Blur / Drop Shadow / Inner Shadow [v0.x]
+* Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
 
 **Sw Raster**
-* Neon / AVX [v0.x]
+* Neon / AVX [v0.x] --- Working
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
