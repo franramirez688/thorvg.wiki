@@ -51,4 +51,7 @@
 **Tizen Maui (Collabo - https://github.com/Samsung/Tizen.NET)**
 * Support Tizen Maui Graphics Backend with C# binding
 
+**Tizen 7.5 (Collao - https://www.tizen.org)**
+* Replace the rlottie integration with ThorVG to support Lottie Animation [?]
+
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
