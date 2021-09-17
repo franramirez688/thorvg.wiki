@@ -20,7 +20,7 @@
 * https://github.com/Samsung/thorvg/issues/34
 
 **SVG CSS Style**
-*https://github.com/Samsung/thorvg/issues/702
+* https://github.com/Samsung/thorvg/issues/702
 
 **Static JPG/PNG Loaders**
 * https://github.com/Samsung/thorvg/issues/594
