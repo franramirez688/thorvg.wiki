@@ -13,8 +13,8 @@
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
 
-** TVG Customization **
-* Support Runtime Customization Funtions [?]
+**TVG Customization**
+* Support Runtime Paints Customization Feature [?]
 
 **Vulkan Raster**
 * Introduce to spec cover [?]
