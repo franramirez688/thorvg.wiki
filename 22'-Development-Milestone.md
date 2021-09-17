@@ -47,7 +47,7 @@
 * https://github.com/Samsung/thorvg/issues/587
 
 **Rust Binding**
-* Intrduce Rust Binding [?]
+* Introduce Rust Binding [?]
 
 **Infra - Add Window Test Environment**
 * https://github.com/Samsung/thorvg/issues/600
