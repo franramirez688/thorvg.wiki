@@ -28,6 +28,9 @@
 **TVG Customization**
 * https://github.com/Samsung/thorvg/issues/693
 
+**Enhance SW Raster to support Image Anti-Aliasing**
+https://github.com/Samsung/thorvg/issues/161
+
 **Tesselelation & Image Mapping**
 * Support Polygon based Texture mapping mechanism [?]
 
