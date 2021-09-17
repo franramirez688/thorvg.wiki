@@ -13,6 +13,11 @@
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
 
+**Lottie Animation**
+
+**C# Binding**
+**Rust Binding**
+
 **Tizen Maui (Collabo - https://www.tizen.org)**
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
