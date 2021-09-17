@@ -19,6 +19,9 @@
 * Introduce to spec cover [v1.0] --- Pending
 * https://github.com/Samsung/thorvg/issues/34
 
+** SVG CSS Style**
+https://github.com/Samsung/thorvg/issues/693
+
 **Static JPG/PNG Loaders**
 * https://github.com/Samsung/thorvg/issues/594
 
