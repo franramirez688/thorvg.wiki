@@ -44,7 +44,7 @@
 * Integrate rlottie implementation with ThorVG [?]
 
 **C# Binding**
-* Introduce C# Binding [?]
+* https://github.com/Samsung/thorvg/issues/587
 
 **Rust Binding**
 * Intrduce Rust Binding [?]
