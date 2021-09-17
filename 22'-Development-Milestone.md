@@ -18,6 +18,7 @@
 
 **Vulkan Raster**
 * Introduce to spec cover [?]
+* https://github.com/Samsung/thorvg/issues/474
 
 **Lottie Animation**
 * Integrate rlottie implementation with ThorVG [?]
