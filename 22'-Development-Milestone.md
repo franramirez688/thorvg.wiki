@@ -23,7 +23,7 @@
 * https://github.com/Samsung/thorvg/issues/594
 
 **TVG Customization**
-* Support Runtime Paints Customization Feature [?]
+* https://github.com/Samsung/thorvg/issues/693
 
 **Tesselelation & Image Mapping**
 * Support Polygon based Texture mapping mechanism [?]
