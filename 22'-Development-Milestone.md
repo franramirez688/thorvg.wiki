@@ -19,6 +19,9 @@
 * Introduce to spec cover [v1.0] --- Pending
 * https://github.com/Samsung/thorvg/issues/34
 
+** Static JPG/PNG Loaders**
+https://github.com/Samsung/thorvg/issues/594
+
 **TVG Customization**
 * Support Runtime Paints Customization Feature [?]
 
