@@ -1,28 +1,34 @@
-**Maskings**
-* Add / Subtract / Intersect / Difference [v0.x] --- Pending
+**Sw Raster**
+* Neon / AVX [v0.x] --- Working
 
 **Blendings**
 * Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
 
+**Maskings**
+* Add / Subtract / Intersect / Difference [v0.x] --- Pending
+
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
-
-**Sw Raster**
-* Neon / AVX [v0.x] --- Working
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
 
+**Vulkan Raster**
+* Introduce to spec cover [?]
+
 **Lottie Animation**
+* Integrate rlottie implementation with ThorVG [?]
 
 **C# Binding**
+* Introduce C# Binding [?]
 
 **Rust Binding**
-
-**Tizen Maui (Collabo - https://www.tizen.org)**
+* Intrduce Rust Binding [?]
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
 * Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
 * https://github.com/godotengine/godot-proposals/issues/2912
+
+**Tizen Maui (Collabo - https://www.tizen.org)**
 
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
