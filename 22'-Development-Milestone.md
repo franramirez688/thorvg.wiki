@@ -35,7 +35,6 @@ https://github.com/Samsung/thorvg/issues/594
 * Support Basic Font Drawing [?]
 
 **Vulkan Raster**
-* Introduce to spec cover [?]
 * https://github.com/Samsung/thorvg/issues/474
 
 **Lottie Animation**
