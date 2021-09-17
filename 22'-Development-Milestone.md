@@ -29,6 +29,7 @@
 * Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
 * https://github.com/godotengine/godot-proposals/issues/2912
 
-**Tizen Maui (Collabo - https://www.tizen.org)**
+**Tizen Maui (Collabo - https://github.com/Samsung/Tizen.NET)**
+* Support Tizen Maui Graphics Backend with C# binding
 
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
