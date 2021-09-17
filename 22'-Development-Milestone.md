@@ -55,6 +55,6 @@
 * Replace the rlottie integration with ThorVG to support Lottie Animation [?]
 
 **Tizen 7.5 (Collao - https://www.tizen.org)**
-* Enhance the CanvasView / Lottie Animation by replacing the ThorVG Raster Engine (to GL or Vulkan) [?]
+* Enhance the [Canvas/VectorAnimation/VectorImage]View implementation by replacing the ThorVG Raster Engine (to GL or Vulkan) [?]
 
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
