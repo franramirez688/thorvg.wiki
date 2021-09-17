@@ -50,4 +50,4 @@
 * Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
 * https://github.com/godotengine/godot-proposals/issues/2912
 
-See Also: https://github.com/Samsung/thorvg/wiki/Release-Plan
+See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
