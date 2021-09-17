@@ -46,9 +46,7 @@
 **Rust Binding**
 * Intrduce Rust Binding [?]
 
-
-**Infra**
-* Add Window Test Environment [?]
+**Infra - Add Window Test Environment**
 * https://github.com/Samsung/thorvg/issues/600
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
