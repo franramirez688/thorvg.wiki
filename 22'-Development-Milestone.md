@@ -1,20 +1,35 @@
 **Sw Raster**
 * Neon / AVX [v0.x] --- Working
+* https://github.com/Samsung/thorvg/issues/29
+* https://github.com/Samsung/thorvg/issues/30
 
 **Blendings**
 * Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
+* https://github.com/Samsung/thorvg/issues/307
 
 **Maskings**
 * Add / Subtract / Intersect / Difference [v0.x] --- Pending
+* https://github.com/Samsung/thorvg/issues/404
 
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
+* https://github.com/Samsung/thorvg/issues/374
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
+* https://github.com/Samsung/thorvg/issues/34
 
 **TVG Customization**
 * Support Runtime Paints Customization Feature [?]
+
+**Tesselelation & Image Mapping**
+* Support Polygon based Texture mapping mechanism [?]
+
+**Point Drawing Feature**
+* Support Point Drawing mechanism [?]
+
+**Font Drawing**
+* Support Basic Font Drawing [?]
 
 **Vulkan Raster**
 * Introduce to spec cover [?]
