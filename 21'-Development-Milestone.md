@@ -13,13 +13,13 @@
 * Add / Subtract / Intersect / Difference [v0.5] --- Pending
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.7] --- Working
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.6] --- Working
 
 **Filters**
-* Blur / Drop Shadow / Inner Shadow [v0.7] --- Pending
+* Blur / Drop Shadow / Inner Shadow [v0.6] --- Pending
 
 **Sw Raster**
-* Neon / AVX [v0.7] --- Working
+* Neon / AVX [v0.6] --- Working
 
 **GL Raster** 
 * Introduce to spec cover [v1.0] --- Pending
@@ -29,11 +29,11 @@
 * ~~Official Site (www.thorvg.org) [v0.1] --- Completed~~
 * ~~Unit Tests API Coverage 100% [v0.4] --- Completed~~
 * ~~Logging infra [v0.4] --- Completed~~
-* ~~Unit Tests Line Coverage 80% [v0.7] --- Completed~~
-* A Unified functional test application [v0.6] --- Pending
+* ~~Unit Tests Line Coverage 80% [v0.6] --- Completed~~
+* A Unified functional test application [v0.5] --- Pending
 
 **Bindings** 
-* Release CAPIs [v0.7]
+* Release CAPIs [v0.6]
 
 **ThorVG Viewer**
 * ~~Support TVG format import/export functions [v0.5] --- Completed~~
@@ -48,7 +48,7 @@
 * https://github.com/rive-app/rive-tizen
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
-* Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
+* Use ThorVG instead of NanoSVG for importing SVGs [v0.5] --- Pending
 * https://github.com/godotengine/godot-proposals/issues/2912
 
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
