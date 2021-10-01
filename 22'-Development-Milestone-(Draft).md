@@ -60,7 +60,7 @@
 * https://github.com/godotengine/godot-proposals/issues/2912
 
 **Tizen Maui (Collabo - https://github.com/Samsung/Tizen.NET)**
-* Support Tizen Maui Graphics Backend with C# binding
+* Support Tizen Maui Graphics Backend with C# binding [?]
 
 **Tizen 7.0 (Collabo - https://www.tizen.org)**
 * Replace the rlottie integration with ThorVG to support Lottie Animation [?]
