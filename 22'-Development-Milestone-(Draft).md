@@ -3,57 +3,39 @@
 * https://github.com/Samsung/thorvg/issues/29
 * https://github.com/Samsung/thorvg/issues/30
 
+**Lottie Animation**
+* Integrate rlottie implementation with ThorVG
+* https://github.com/samsung/rlottie
+
+**Static JPG/PNG Loaders**
+* https://github.com/Samsung/thorvg/issues/594
+
+**Infra - Add Window Test Environment**
+* https://github.com/Samsung/thorvg/issues/600
+
+**C# Binding**
+* https://github.com/Samsung/thorvg/issues/587
+
+**TVG Customization**
+* https://github.com/Samsung/thorvg/issues/693
+
+**Vulkan Raster**
+* https://github.com/Samsung/thorvg/issues/474
+
+**Enhance SW Raster to support Image Anti-Aliasing**
+* https://github.com/Samsung/thorvg/issues/161
+
 **Blendings**
 * Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
 * https://github.com/Samsung/thorvg/issues/307
-
-**Maskings**
-* Add / Subtract / Intersect / Difference [v0.x] --- Pending
-* https://github.com/Samsung/thorvg/issues/404
 
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
 * https://github.com/Samsung/thorvg/issues/374
 
-**GL Raster** 
-* Introduce to spec cover [v1.0] --- Pending
-* https://github.com/Samsung/thorvg/issues/34
-
-**SVG CSS Style**
-* https://github.com/Samsung/thorvg/issues/702
-
-**Static JPG/PNG Loaders**
-* https://github.com/Samsung/thorvg/issues/594
-
-**TVG Customization**
-* https://github.com/Samsung/thorvg/issues/693
-
-**Enhance SW Raster to support Image Anti-Aliasing**
-* https://github.com/Samsung/thorvg/issues/161
-
-**Tesselelation & Image Mapping**
-* Support Polygon based Texture mapping mechanism [?]
-
-**Point Drawing Feature**
-* Support Point Drawing mechanism [?]
-
-**Font Drawing**
-* Support Basic Font Drawing [?]
-
-**Vulkan Raster**
-* https://github.com/Samsung/thorvg/issues/474
-
-**Lottie Animation**
-* Integrate rlottie implementation with ThorVG [?]
-
-**C# Binding**
-* https://github.com/Samsung/thorvg/issues/587
-
-**Rust Binding**
-* Introduce Rust Binding [?]
-
-**Infra - Add Window Test Environment**
-* https://github.com/Samsung/thorvg/issues/600
+**Maskings**
+* Add / Subtract / Intersect / Difference [v0.x] --- Pending
+* https://github.com/Samsung/thorvg/issues/404
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
 * Use ThorVG instead of NanoSVG for importing SVGs [v0.6] --- Working
