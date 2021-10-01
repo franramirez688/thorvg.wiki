@@ -40,7 +40,7 @@
 
 **Tizen 6.5 (Collabo - https://www.tizen.org)**
 * ~~Support Tizen SVG Feature [v0.1] --- Completed~~
-* Support Tizen Vector Drawing Primitives [v0.5] --- Working
+* ~~Support Tizen Vector Drawing Primitives [v0.5] --- Completed~~
 
 **Rive Animation (Collabo - https://rive.app)**
 * Support Rive Animation for Tizen [v0.7] --- Working
