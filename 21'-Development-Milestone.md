@@ -43,7 +43,7 @@
 * ~~Support Tizen Vector Drawing Primitives [v0.5] --- Completed~~
 
 **Rive Animation (Collabo - https://rive.app)**
-* Support Rive Animation for Tizen [v0.7] --- Working
+* ~~Support Rive Animation for Tizen [v0.7] --- Completed~~
 * https://github.com/rive-app/rive-tizen
 
 **Godot Engine 4 (Collabo - https://godotengine.org)**
