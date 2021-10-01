@@ -48,6 +48,6 @@
 * Replace the rlottie integration with ThorVG to support Lottie Animation [?]
 
 **Tizen 7.5 (Collabo - https://www.tizen.org)**
-* Enhance the Dali (Canvas/VectorAnimation/VectorImage) View by replacing the ThorVG Raster Engine (to GL or Vulkan) [?]
+* Enhance the Dali (Canvas/VectorAnimation/VectorImage) View by replacing the ThorVG Raster Engine (to Vulkan) [?]
 
 See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
