@@ -36,7 +36,8 @@
 * Release CAPIs [v0.7]
 
 **ThorVG Viewer**
-* Support TVG format import/export functions [v0.5] --- Working
+* ~~Support TVG format import/export functions [v0.5] --- Completed~~
+* https://www.thorvg.org/viewer
 
 **Tizen 6.5 (Collabo - https://www.tizen.org)**
 * ~~Support Tizen SVG Feature [v0.1] --- Completed~~
