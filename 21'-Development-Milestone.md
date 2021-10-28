@@ -30,6 +30,7 @@
 * ~~Unit Tests API Coverage 100% [v0.4] --- Completed~~
 * ~~Logging infra [v0.4] --- Completed~~
 * ~~Unit Tests Line Coverage 80% [v0.6] --- Completed~~
+* ~~Infra - Add Window Test Environment [v0.6] -- Completed~~
 * A Unified functional test application [v0.5] --- Pending
 
 **Bindings** 
