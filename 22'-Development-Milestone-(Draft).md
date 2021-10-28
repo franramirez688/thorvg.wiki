@@ -10,9 +10,6 @@
 **Static JPG/PNG Loaders**
 * https://github.com/Samsung/thorvg/issues/594
 
-**Infra - Add Window Test Environment**
-* https://github.com/Samsung/thorvg/issues/600
-
 **C# Binding**
 * https://github.com/Samsung/thorvg/issues/587
 
