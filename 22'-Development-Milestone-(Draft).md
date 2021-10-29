@@ -7,9 +7,6 @@
 * Integrate rlottie implementation with ThorVG
 * https://github.com/samsung/rlottie
 
-**Static JPG/PNG Loaders**
-* https://github.com/Samsung/thorvg/issues/594
-
 **C# Binding**
 * https://github.com/Samsung/thorvg/issues/587
 
