@@ -10,5 +10,5 @@ sudo ninja install test coverage-html -C build
 ```
 
 Check the result:
-![lcov](https://user-images.githubusercontent.com/67589014/139603187-550bd2ca-8d48-4257-9fa9-d0ecd29b92b5.PNG)
-Last Update: 31/Oct/2021
+![shot-2021-11-02_13-54-07](https://user-images.githubusercontent.com/3711518/139789097-24329b4b-a748-48d2-be6c-7001b4016420.jpg)
+Last Update: 02/Nov/2021
