@@ -34,7 +34,7 @@
 * A Unified functional test application [v0.5] --- Pending
 
 **Bindings** 
-* Release CAPIs [v0.6]
+* ~~Release CAPIs [v0.6] --- Completed~~
 
 **ThorVG Viewer**
 * ~~Support TVG format import/export functions [v0.5] --- Completed~~
