@@ -17,7 +17,7 @@
 * https://github.com/Samsung/thorvg/issues/474
 
 **Enhance SW Raster to support Image Anti-Aliasing**
-~~* https://github.com/Samsung/thorvg/issues/161 [v0.7]~~
+* ~~ https://github.com/Samsung/thorvg/issues/161 [v0.7]~~
 
 **Windows backend**
 * Support Wayland & MS windows port for app development
