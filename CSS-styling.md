@@ -44,20 +44,22 @@ The result should look as follows:
 
 Feature | Status
 ------- | ------
-type selector `tag`                | done (for graphic tags)
-class selector `.name`             | done (for graphic tags)
-type+class selector `tag.name`     | done (for graphic tags)
-the above selectors for group tags | tbd
-clipath and masks support          | tbd
-id selector `#id`                  | tbd 
-combined selectors `tag1 > tag2`   | to consider
-gradients, stops                   | tbd
-styling inside CDATA block         | done
-proper precedence                  | done
-define style after it is used      | done
-style attributes (type, media, id) | to consider
-geometry attributes (SVG2 only)    | to consider
-`!important` property              | to consider  
+type selector `tag`                 | done (for graphic tags)
+class selector `.name`              | done (for graphic tags)
+type+class selector `tag.name`      | done (for graphic tags)
+the above selectors for group tags  | tbd
+clipath and masks support           | tbd
+id selector `#id`                   | tbd 
+combined selectors `tag1 > tag2`    | to consider
+gradients, stops                    | tbd
+styling inside CDATA block          | done
+proper precedence                   | done
+define style after it is used       | done
+style attributes (type, media, id)  | to consider
+geometry attributes (SVG2 only)     | to consider
+`!important` property               | to consider  
+apply style to defs children nodes? | to check
+
 
 
 # External CSS style sheets
