@@ -78,10 +78,9 @@ Feature | Status
 type selector `tag`                 | done
 class selector `.name`              | done
 type+class selector `tag.name`      | done
-clipath and masks support           | tbd
 id selector `#id`                   | tbd 
 combined selectors `tag1 > tag2`    | to consider
-gradients, stops                    | tbd
+gradients/stops styling support     | tbd
 styling inside CDATA block          | done
 proper precedence                   | done
 define style after it is used       | done
