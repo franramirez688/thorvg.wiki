@@ -6,8 +6,6 @@ ThorVG supports CSS in SVG since v0.8. There are three general ways to use CSS s
 
 
 # Inline styling
-Supported in TVG.
-
 It's a method with the highest precedence - it overwrites the values set using the attributes and all other methods of CSS styling.
 
 ## Example:
