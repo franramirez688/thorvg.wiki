@@ -1,8 +1,8 @@
 ThorVG supports CSS in SVG since v0.8. There are three general ways to use CSS styling in an SVG file:
 
-- inline styling - supported in TVG since v0.8
-- internal CSS style sheets - currently under development
-- external CSS style sheets - not supported yet
+- Inline styling - supported in TVG since v0.8
+- Internal CSS style sheets - currently under development
+- External CSS style sheets - not supported yet
 
 
 # Inline styling
