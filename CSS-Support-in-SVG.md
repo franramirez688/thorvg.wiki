@@ -28,9 +28,9 @@ We are currently gradually introducing this method into TVG.
 In the table below you can find the supported features, the ones that we plan to support and some that we can consider, especially on demand.
 
 Within the internal CSS styling different selectors have different precedence - the more specific the selector is, the higher its precedence. For the selectors currently introduced into the TVG, starting with the one with the highest precedence:
-- type and class selector 
-- class selector
-- type selector
+- Type and class selector 
+- Class selector
+- Type selector
 
 ## Example:
 In the svg file below you can see the example usage of each of mentioned selectors:
@@ -70,23 +70,23 @@ The result should look as follows:
 
 ![internal_style_prec](https://user-images.githubusercontent.com/67589014/151678659-8548eb57-54b5-466b-9b11-05839c8430a1.png)
 
-## The current status of development:
+## Progress:
 
 Feature | Status
 ------- | ------
-type selector `tag`                 | done
-class selector `.name`              | done
-type+class selector `tag.name`      | done
-id selector `#id`                   | tbd 
-combined selectors `tag1 > tag2`    | to consider
-gradients/stops styling support     | tbd
-styling inside CDATA block          | done
-proper precedence                   | done
-define style after it is used       | done
-style attributes (type, media, id)  | to consider
-geometry attributes (SVG2 only)     | to consider
-`!important` property               | to consider  
-apply style to defs children nodes? | to check
+type selector `tag`                 | Done
+class selector `.name`              | Done
+type+class selector `tag.name`      | Done
+styling inside CDATA block          | Done
+proper precedence                   | Done
+define style after it is used       | Done
+id selector `#id`                   | Pending
+gradients/stops styling support     | Pending
+combined selectors `tag1 > tag2`    | Not Supported
+style attributes (type, media, id)  | Not Supported
+geometry attributes (SVG2 only)     | Not Supported
+`!important` property               | Not Supported
+apply style to defs children nodes? | Not Supported
 
 
 
