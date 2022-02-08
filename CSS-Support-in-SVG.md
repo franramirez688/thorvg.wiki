@@ -1,6 +1,6 @@
 There are three general ways to use CSS styling in an SVG file:
 - inline styling - supported in TVG
-- internal CSS style sheets - currently under development
+- internal CSS style sheets - currently under development [v0.7]
 - external CSS style sheets - not supported yet
 
 
