@@ -11,7 +11,7 @@
 * https://github.com/Samsung/thorvg/issues/587
 
 **TVG Customization**
-* https://github.com/Samsung/thorvg/issues/693
+* ~~https://github.com/Samsung/thorvg/issues/693 --- Completed~~
 
 **Vulkan Raster**
 * https://github.com/Samsung/thorvg/issues/474
