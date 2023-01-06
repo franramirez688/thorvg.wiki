@@ -1,13 +1,13 @@
 **Lottie Animation**
-* Support major features of Lottie Animation
+* Support major features of Lottie Animation - Pending
 * https://github.com/Samsung/thorvg/issues/692
 
 **Platform Integration & packaging**
-* Support Android, iOS, Linux
+* Support Android, iOS, Linux - Pending
 * https://github.com/Samsung/thorvg/issues/1167
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Pending
 * https://github.com/Samsung/thorvg/issues/307
 
 **Maskings**
@@ -15,7 +15,7 @@
 * https://github.com/Samsung/thorvg/issues/404
 
 **Sw Raster**
-* Neon / AVX [v0.x] --- Working
+* Neon / AVX [v0.x] --- Pending
 * https://github.com/Samsung/thorvg/issues/29
 * https://github.com/Samsung/thorvg/issues/30
 
