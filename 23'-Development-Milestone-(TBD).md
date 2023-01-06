@@ -23,4 +23,4 @@
 * Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
 * https://github.com/Samsung/thorvg/issues/374
 
-See Also: https://github.com/Samsung/thorvg/wiki/v0.x-Release-Plan
+See Also: https://github.com/Samsung/thorvg/wiki/v1.0-Release-Plan
