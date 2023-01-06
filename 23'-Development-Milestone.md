@@ -3,7 +3,7 @@
 * https://github.com/Samsung/thorvg/issues/692
 
 **Platform Integration**
-* Android, iOS packaging
+* Support Android, iOS
 * https://github.com/Samsung/thorvg/issues/1167
 
 **Blendings**
