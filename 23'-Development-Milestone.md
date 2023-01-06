@@ -2,7 +2,7 @@
 * Support major features of Lottie Animation
 * https://github.com/Samsung/thorvg/issues/692
 
-**Platform Integration**
+**Platform Integration & packaging**
 * Support Android, iOS, Linux
 * https://github.com/Samsung/thorvg/issues/1167
 
