@@ -2,13 +2,13 @@
 * Support major features of Lottie Animation - v1.0
 * https://github.com/Samsung/thorvg/issues/692
 
-**Platform Integration & packaging**
-* Support Android, iOS, Linux - Pending
-* https://github.com/Samsung/thorvg/issues/1167
-
 **Blendings**
 * Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- v1.0
 * https://github.com/Samsung/thorvg/issues/307
+
+**Platform Integration & packaging**
+* Support Android, iOS, Linux - Pending
+* https://github.com/Samsung/thorvg/issues/1167
 
 **Maskings**
 * Add / Subtract / Intersect / Difference [v0.x] --- Pending
