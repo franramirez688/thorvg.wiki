@@ -19,7 +19,7 @@
 * https://github.com/thorvg/thorvg/issues/374
 
 **Platform Support & CI**
-* Support Android, iOS, Linux - Pending
+* Support Android, iOS, Linux [v1.x] --- Pending
 * https://github.com/thorvg/thorvg/issues/1167
 * https://github.com/thorvg/thorvg/issues/1433
 
