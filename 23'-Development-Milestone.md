@@ -11,13 +11,13 @@
 * https://github.com/Samsung/thorvg/issues/1167
 
 **Maskings**
-* Add / Subtract / Intersect / Difference [v0.x] --- Pending
-* https://github.com/Samsung/thorvg/issues/404
+* Add / Subtract / Intersect / Difference --- v0.10
+* https://github.com/thorvg/thorvg/issues/404
 
 **Sw Raster**
 * Neon / AVX [v0.x] --- Pending
-* https://github.com/Samsung/thorvg/issues/29
-* https://github.com/Samsung/thorvg/issues/30
+* https://github.com/thorvg/thorvg/issues/29
+* https://github.com/thorvg/thorvg/issues/30
 
 **Filters**
 * Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
