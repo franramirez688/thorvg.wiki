@@ -18,7 +18,7 @@
 * Blur / Drop Shadow / Inner Shadow --- v1.1
 * https://github.com/thorvg/thorvg/issues/374
 
-**Platform Integration, CI, packaging**
+**Platform Support & CI**
 * Support Android, iOS, Linux - Pending
 * https://github.com/thorvg/thorvg/issues/1167
 * https://github.com/thorvg/thorvg/issues/1433
