@@ -28,6 +28,7 @@
 * https://github.com/thorvg/thorvg/issues/29
 * https://github.com/thorvg/thorvg/issues/30
 
-![image](https://github.com/thorvg/thorvg/assets/3711518/d6467911-43a8-4952-8cf9-c43139c4bc02)
+![image](https://github.com/thorvg/thorvg/assets/3711518/8efbcd2d-2264-44d9-bdf8-25f670e8dd27)
+
 
 See Also: https://github.com/thorvg/thorvg/wiki/v1.0-Release-Plan
