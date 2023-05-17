@@ -1,5 +1,5 @@
 **Lottie Animation**
-* Support major features of Lottie Animation - v1.0
+* Support basic features of Lottie Animation - v1.0
 * https://github.com/thorvg/thorvg/issues/692
 
 **Maskings**
