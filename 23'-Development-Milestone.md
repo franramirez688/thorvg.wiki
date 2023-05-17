@@ -14,14 +14,18 @@
 * Add / Subtract / Intersect / Difference --- v0.10
 * https://github.com/thorvg/thorvg/issues/404
 
+**Fonts**
+* Basic Text drawing --- v1.1
+* https://github.com/thorvg/thorvg/issues/969
+
+**Filters**
+* Blur / Drop Shadow / Inner Shadow --- v1.1
+* https://github.com/thorvg/thorvg/issues/374
+
 **Sw Raster**
 * Neon / AVX [v0.x] --- Pending
 * https://github.com/thorvg/thorvg/issues/29
 * https://github.com/thorvg/thorvg/issues/30
-
-**Filters**
-* Blur / Drop Shadow / Inner Shadow [v0.x] --- Pending
-* https://github.com/thorvg/thorvg/issues/374
 
 ![image](https://github.com/thorvg/thorvg/assets/3711518/d6467911-43a8-4952-8cf9-c43139c4bc02)
 
