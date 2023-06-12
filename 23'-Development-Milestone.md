@@ -7,7 +7,7 @@
 * ~~https://github.com/thorvg/thorvg/issues/404~~
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.10] --- Working
 * https://github.com/thorvg/thorvg/issues/307
 
 **Fonts**
