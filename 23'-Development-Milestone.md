@@ -3,11 +3,11 @@
 * https://github.com/thorvg/thorvg/issues/692
 
 **Maskings**
-* Add / Subtract / Intersect / Difference --- v0.10
-* https://github.com/thorvg/thorvg/issues/404
+* ~~Add / Subtract / Intersect / Difference --- Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/404~~
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- v1.0
+* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.x] --- Working
 * https://github.com/thorvg/thorvg/issues/307
 
 **Fonts**
@@ -32,3 +32,4 @@
 
 
 See Also: https://github.com/thorvg/thorvg/wiki/v1.0-Release-Plan
+***
