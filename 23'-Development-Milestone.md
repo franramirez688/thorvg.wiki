@@ -7,8 +7,8 @@
 * ~~https://github.com/thorvg/thorvg/issues/404~~
 
 **Blendings**
-* Clear / Src / Dst / Over / Dst Over / Src In / Dst In / Src Out / Dst Out [v0.10] --- Working
-* https://github.com/thorvg/thorvg/issues/307
+* ~~Screen / Multiply / Overlay / SrcOver / Darken / Lighten / ColorDodge / ColorBurn / HardLight / SoftLight / Difference / Exclusion [v0.10] --- Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/307~~
 
 **Fonts**
 * Basic Text drawing --- v1.1
