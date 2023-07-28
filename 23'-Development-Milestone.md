@@ -24,7 +24,7 @@
 * https://github.com/thorvg/thorvg/issues/1433
 
 **Sw Raster**
-* Neon / AVX [v0.x] --- Pending
+* Enhance SIMD(Neon / AVX) operations [v0.x] --- Pending
 * https://github.com/thorvg/thorvg/issues/29
 * https://github.com/thorvg/thorvg/issues/30
 
