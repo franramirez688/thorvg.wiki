@@ -1,6 +1,6 @@
 **Lottie Animation**
-* Support basic features of Lottie Animation - Working
-* https://github.com/thorvg/thorvg/issues/692
+* ~~Support basic features of Lottie Animation - Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/692~~
 
 **Maskings**
 * ~~Add / Subtract / Intersect / Difference --- Completed~~
