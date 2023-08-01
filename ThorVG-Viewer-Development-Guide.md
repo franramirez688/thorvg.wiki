@@ -32,8 +32,8 @@ $ ./wasm_build.sh {absolute path}/emsdk/
 # Enter ThorVG WebAssembly code build result directory
 $ cd ./thorvg/build_wasm/src/wasm/
 
-# Run index.html on your browser
-$ emrun --browser chrome(or firefox) ./index.html
+# Run test.html on your browser
+$ emrun --browser chrome(or firefox) ./test.html
 ```
 2. You can also check WebAssembly code on [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer)
 ```
