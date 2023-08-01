@@ -21,7 +21,7 @@ $ rm -rf ./build_wasm
 # Build ThorVG using Enscripten
 $ ./wasm_build.sh {absolute path}/emsdk/
 ```
-* You will get following build results in build_wasm/src folder
+* You will get following build results in build_wasm/src/wasm folder
   * ThorVG WebAssembly code: `thorvg-wasm.wasm`
   * JavaScript binding: `thorvg-wasm.js` 
 
@@ -30,7 +30,7 @@ $ ./wasm_build.sh {absolute path}/emsdk/
 1. You can check WebAssembly code
 ```
 # Enter ThorVG WebAssembly code build result directory
-$ cd ./thorvg/build_wasm/src/
+$ cd ./thorvg/build_wasm/src/wasm/
 
 # Run index.html on your browser
 $ emrun --browser chrome(or firefox) ./index.html
