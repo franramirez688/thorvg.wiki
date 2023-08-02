@@ -30,7 +30,7 @@ $ ./wasm_build.sh {absolute path}/emsdk/
 1. You can check WebAssembly code
 ```
 # Enter ThorVG WebAssembly code build result directory
-$ cd ./thorvg/build_wasm/src/wasm/
+$ cd ./thorvg/build_wasm/src/bindings/wasm/
 
 # Run test.html on your browser
 $ emrun --browser chrome(or firefox) ./test.html
