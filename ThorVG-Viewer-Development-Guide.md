@@ -27,13 +27,16 @@ $ ./wasm_build.sh {absolute path}/emsdk/
 
 ### Test WebAssembly code
 
-1. You can check WebAssembly code
+You can test the ThorVG Viewer with the new WebAssembly code.
 ```
-# Enter ThorVG WebAssembly code build result directory
-$ cd ./thorvg/build_wasm/src/bindings/wasm/
+# Prepare the thorvg viewer.
+$ git clone https://github.com/thorvg/thorvg.viewer.git
 
-# Run test.html on your browser
-$ emrun --browser chrome(or firefox) ./test.html
+# Copy the ThorVG WebAssembly code to the thorvg viewer.
+$ cp ./thorvg/build_wasm/src/bindings/wasm/thorvg-wasm.* ./thorvg.viewer
+
+# Move to the thorvg.viewer repo and run index.html on your browser
+$ emrun --browser chrome(or firefox) ./index.html
 ```
 2. You can also check WebAssembly code on [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer)
 ```
@@ -43,7 +46,7 @@ $ git clone https://github.com/thorvg/thorvg.viewer
 # Enter ThorVG Viewer
 $ cd ./thorvg.viewer
 
-# Copy ThorVG WebAssembly code build result
+# Copy the new ThorVG WebAssembly code build result
 $ cp {path to thorvg}/build_wasm/src/wasm/thorvg-wasm.* ./
 
 # Run index.html on your browser
