@@ -36,5 +36,5 @@ $ git clone https://github.com/thorvg/thorvg.viewer.git
 $ cp ./thorvg/build_wasm/src/bindings/wasm/thorvg-wasm.* ./thorvg.viewer
 
 # Move to the thorvg.viewer repo and run index.html on your browser
-$ emrun --browser chrome(or firefox) ./index.html
+$ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
 ```
