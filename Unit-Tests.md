@@ -6,7 +6,7 @@ Run Test:
 
 ```
 $meson . builddir -Dtests=true -Db_coverage=true -Dbindings='capi' -Dloaders='all' -Dsavers='tvg'
-$ninja -C builddir install test  //make it sure test is working
+$ninja -C builddir install test  //make sure the test is working
 $ninja -C builddir install test coverage-html 
 ```
 
