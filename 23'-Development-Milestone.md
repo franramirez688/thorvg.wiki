@@ -27,8 +27,8 @@
 * Blur / Drop Shadow / Inner Shadow --- v1.1
 * https://github.com/thorvg/thorvg/issues/374
 
-**Lottie Player Web Support**
-* Lottie Animation Player for Web
+**Web Player Support**
+* Lottie Animation Player Web Package Support
 * https://github.com/thorvg/thorvg/issues/1428
 
 **Sw Raster**
