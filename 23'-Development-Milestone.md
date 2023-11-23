@@ -23,13 +23,13 @@
 * Basic Text drawing --- Working
 * https://github.com/thorvg/thorvg/issues/969
 
-**Filters**
-* Blur / Drop Shadow / Inner Shadow --- v1.1
-* https://github.com/thorvg/thorvg/issues/374
-
 **Web Player Support**
 * Lottie Animation Player Web Package Support
 * https://github.com/thorvg/thorvg/issues/1428
+
+**Filters**
+* Blur / Drop Shadow / Inner Shadow --- v1.1
+* https://github.com/thorvg/thorvg/issues/374
 
 **Sw Raster**
 * Enhance SIMD(Neon / AVX) operations [v0.x] --- Pending
