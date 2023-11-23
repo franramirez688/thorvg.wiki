@@ -27,6 +27,9 @@
 * Blur / Drop Shadow / Inner Shadow --- v1.1
 * https://github.com/thorvg/thorvg/issues/374
 
+**Lottie Player Web Support**
+* https://github.com/thorvg/thorvg/issues/1428
+
 **Sw Raster**
 * Enhance SIMD(Neon / AVX) operations [v0.x] --- Pending
 * https://github.com/thorvg/thorvg/issues/29
