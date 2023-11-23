@@ -15,12 +15,12 @@
 * https://github.com/thorvg/thorvg/issues/1479
 
 **Platform Support & CI**
-* Support Android, iOS, Linux [v1.x] --- Working
-* https://github.com/thorvg/thorvg/issues/1167
-* https://github.com/thorvg/thorvg/issues/1433
+* ~~Support Android, iOS, Linux [v1.x] --- Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/1167~~
+* ~~https://github.com/thorvg/thorvg/issues/1433~~
 
 **Fonts**
-* Basic Text drawing --- Pending
+* Basic Text drawing --- Working
 * https://github.com/thorvg/thorvg/issues/969
 
 **Filters**
