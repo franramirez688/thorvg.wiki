@@ -28,6 +28,7 @@
 * https://github.com/thorvg/thorvg/issues/374
 
 **Lottie Player Web Support**
+* Lottie Animation Player for Web
 * https://github.com/thorvg/thorvg/issues/1428
 
 **Sw Raster**
