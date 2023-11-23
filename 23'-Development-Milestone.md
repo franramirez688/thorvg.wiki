@@ -10,14 +10,14 @@
 * ~~Screen / Multiply / Overlay / SrcOver / Darken / Lighten / ColorDodge / ColorBurn / HardLight / SoftLight / Difference / Exclusion [v0.10] --- Completed~~
 * ~~https://github.com/thorvg/thorvg/issues/307~~
 
-**WebGPU Raster**
-* Support WebGPU Raster Backend engine --- Working
-* https://github.com/thorvg/thorvg/issues/1479
-
 **Platform Support & CI**
 * ~~Support Android, iOS, Linux [v1.x] --- Completed~~
 * ~~https://github.com/thorvg/thorvg/issues/1167~~
 * ~~https://github.com/thorvg/thorvg/issues/1433~~
+
+**WebGPU Raster**
+* Support WebGPU Raster Backend engine --- Working
+* https://github.com/thorvg/thorvg/issues/1479
 
 **Fonts**
 * Basic Text drawing --- Working
