@@ -24,7 +24,7 @@
 * https://github.com/thorvg/thorvg/issues/969
 
 **Web Player Support**
-* Lottie Animation Player Web Package Support
+* Lottie Animation Player Web Package Support --- Working
 * https://github.com/thorvg/thorvg/issues/1428
 
 **Filters**
