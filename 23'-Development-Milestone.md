@@ -28,7 +28,7 @@
 * https://github.com/thorvg/thorvg/issues/1428
 
 **Filters**
-* Blur / Drop Shadow / Inner Shadow --- v1.1
+* Blur / Drop Shadow / Inner Shadow --- Pending
 * https://github.com/thorvg/thorvg/issues/374
 
 **Sw Raster**
