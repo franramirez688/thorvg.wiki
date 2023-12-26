@@ -19,7 +19,7 @@
 ### **Web Layer Improvements**
 * **Objective:** Focus on enhancing the capabilities and performance of the ThorVG Web Layer.
 
-### **Renderer(Core)**
+### **Renderer Improvements**
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
 * **Issue Reference:** Progress can be tracked at [Issue](https://github.com/thorvg/thorvg/issues/1493)
 
