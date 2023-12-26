@@ -17,7 +17,7 @@
 * **Relevant Issues:** See [Issue #29](https://github.com/thorvg/thorvg/issues/29) and [Issue #30](https://github.com/thorvg/thorvg/issues/30) for updates.
 
 ### **Web Toolkit Improvements**
-* **Objective:** Focus on enhancing the capabilities and performance of the ThorVG Web Layer.
+* **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
 
 ### **Filter Effects**
 * **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters.
@@ -25,6 +25,10 @@
 
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in https://github.com/thorvg/thorvg/issues/1605
+
+### **1.0 Release**
+* **API Refinement and Cleanup Clean:** Focus on revising and streamlining the official APIs to enhance usability and efficiency. 
+* Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
 
 ### **Community Support**
 * Godot
