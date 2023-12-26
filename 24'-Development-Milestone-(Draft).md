@@ -28,7 +28,7 @@
 
 ### **1.0 Release**
 * **API Refinement and Cleanup Clean:** Focus on revising and streamlining the official APIs to enhance usability and efficiency. 
-* Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
+* Issue Reference: Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
 
 ### **Community Support**
 * Godot
