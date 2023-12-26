@@ -15,17 +15,17 @@
 * ~~https://github.com/thorvg/thorvg/issues/1167~~
 * ~~https://github.com/thorvg/thorvg/issues/1433~~
 
+**Fonts**
+* ~~Basic Text drawing --- Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/969~~
+
+**Web Player Support**
+* ~~Lottie Animation Player Web Package Support --- Completed~~
+* ~~https://github.com/thorvg/thorvg/issues/1428~~
+
 **WebGPU Raster**
 * Support WebGPU Raster Backend engine --- Working
 * https://github.com/thorvg/thorvg/issues/1479
-
-**Fonts**
-* Basic Text drawing --- Working
-* https://github.com/thorvg/thorvg/issues/969
-
-**Web Player Support**
-* Lottie Animation Player Web Package Support --- Working
-* https://github.com/thorvg/thorvg/issues/1428
 
 **Filters**
 * Blur / Drop Shadow / Inner Shadow --- Pending
