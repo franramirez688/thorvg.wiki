@@ -39,6 +39,4 @@
 
 ![image](https://github.com/thorvg/thorvg/assets/3711518/bfb4fe57-812d-4a7b-90ec-a47e88d1a609)
 
-
-See Also: https://github.com/thorvg/thorvg/wiki/v1.0-Release-Plan
 ***
