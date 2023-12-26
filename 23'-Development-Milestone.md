@@ -38,5 +38,3 @@
 
 
 ![image](https://github.com/thorvg/thorvg/assets/3711518/de45c009-4330-478a-a621-e5218673ca5f)
-
-***
