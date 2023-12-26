@@ -5,8 +5,8 @@
 * **Blendings Properties:** Developing blending properties for richer animation effects. (currently unstable and not-tested fully)
 
 ### **WebGPU Raster Backend Development**
-* Current Status: Actively working on the WebGPU Raster Backend engine.
-* Progress Tracking: Follow the development at https://github.com/thorvg/thorvg/issues/1479
+* **Current Status:** Actively working on the WebGPU Raster Backend engine.
+* **Progress Tracking:** Follow the development at https://github.com/thorvg/thorvg/issues/1479
 
 ### **Renderer Improvements**
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
@@ -28,7 +28,7 @@
 
 ### **1.0 Release**
 * **API Refinement and Cleanup Clean:** Focus on revising and streamlining the official APIs to enhance usability and efficiency. 
-* Issue Reference: Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
+* **Issue Reference:** Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
 
 ### **Community Support**
 * Godot
