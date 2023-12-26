@@ -16,7 +16,7 @@
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance.
 * **Relevant Issues:** See [Issue #29](https://github.com/thorvg/thorvg/issues/29) and [Issue #30](https://github.com/thorvg/thorvg/issues/30) for updates.
 
-### **Web Layer Improvements**
+### **Web-Layer Improvements**
 * **Objective:** Focus on enhancing the capabilities and performance of the ThorVG Web Layer.
 
 ### **Renderer Improvements**
