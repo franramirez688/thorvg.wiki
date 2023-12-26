@@ -16,6 +16,10 @@
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance.
 * **Relevant Issues:** See [Issue #29](https://github.com/thorvg/thorvg/issues/29) and [Issue #30](https://github.com/thorvg/thorvg/issues/30) for updates.
 
+### **GL Raster Backend Development**
+* **Current Status:** Actively working on the GL Raster Backend engine.
+* **Progress Tracking:** Follow the development at https://github.com/thorvg/thorvg/issues/1687
+
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
 
