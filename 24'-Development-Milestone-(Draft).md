@@ -5,37 +5,31 @@
 * **Blendings Properties:** Developing blending properties for richer animation effects. (currently unstable and not-tested fully)
 
 ### **Renderer Improvements**
-* **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
-* **Issue Reference:** Progress can be tracked at [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
+* **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 
 ### **WebGPU Raster Backend Development**
-* **Current Status:** Actively working on the WebGPU Raster Backend engine.
-* **Progress Tracking:** Follow the development at [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
+* **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
 
 ### **GL Raster Backend Development**
 * **Current Status:** Actively working on the GL Raster Backend engine.
 * **Progress Tracking:** Follow the development at [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)
 
 ### **Software Raster Enhancements**
-* **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance.
-* **Relevant Issues:** See [Issue #29](https://github.com/thorvg/thorvg/issues/29) and [Issue #30](https://github.com/thorvg/thorvg/issues/30) for updates.
+* **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
 
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
 
 ### **Filter Effects**
-* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters.
-* **Development Details:** See [Issue #374](https://github.com/thorvg/thorvg/issues/374) for more information.
-
+* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters. [Issue #374](https://github.com/thorvg/thorvg/issues/374)
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in [Issue #1605](https://github.com/thorvg/thorvg/issues/1605)
 
 ### **Test-Automation Enhancement**
-* **Infrastructure Development for Lottie Animation Testing:** Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
+* Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
 
 ### **1.0 Release**
-* **API Refinement and Cleanup Clean:** Focus on revising and streamlining the official APIs to enhance usability and efficiency. 
-* **Issue Reference:** Track progress and contribute at [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
+* Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 
 ### **Community Support**
 * Godot
