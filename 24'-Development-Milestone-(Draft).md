@@ -26,7 +26,7 @@
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in https://github.com/thorvg/thorvg/issues/1605
 
-### **Community Collaboration**
+### **Community Support**
 * Godot
 * dotlottie
 * LVGL
