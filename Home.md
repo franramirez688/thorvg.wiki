@@ -1,2 +1,1 @@
-Welcome to the Thor Vector Graphics Wiki page!
-See the right side pages for the detailed section.
+Welcome to the Thor Vector Graphics Wiki page! For detailed information, please refer to the sections on the right side of the page.
