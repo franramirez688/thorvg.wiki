@@ -30,6 +30,9 @@
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in https://github.com/thorvg/thorvg/issues/1605
 
+### **Test-Automation Enhancement**
+* **Infrastructure Development for Lottie Animation Testing:** Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
+
 ### **1.0 Release**
 * **API Refinement and Cleanup Clean:** Focus on revising and streamlining the official APIs to enhance usability and efficiency. 
 * **Issue Reference:** Track progress and contribute at https://github.com/thorvg/thorvg/issues/1372
