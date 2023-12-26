@@ -8,9 +8,9 @@
 * Current Status: Actively working on the WebGPU Raster Backend engine.
 * Progress Tracking: Follow the development at https://github.com/thorvg/thorvg/issues/1479
 
-### **Filter Effects**
-* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters.
-* **Development Details:** See [Issue #374](https://github.com/thorvg/thorvg/issues/374) for more information.
+### **Renderer Improvements**
+* **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
+* **Issue Reference:** Progress can be tracked at [Issue](https://github.com/thorvg/thorvg/issues/1493)
 
 ### **Software Raster Enhancements**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance.
@@ -19,9 +19,9 @@
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the capabilities and performance of the ThorVG Web Layer.
 
-### **Renderer Improvements**
-* **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
-* **Issue Reference:** Progress can be tracked at [Issue](https://github.com/thorvg/thorvg/issues/1493)
+### **Filter Effects**
+* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters.
+* **Development Details:** See [Issue #374](https://github.com/thorvg/thorvg/issues/374) for more information.
 
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in https://github.com/thorvg/thorvg/issues/1605
