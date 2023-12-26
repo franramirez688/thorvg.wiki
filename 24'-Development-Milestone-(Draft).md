@@ -1,22 +1,37 @@
-**Lottie Animation**
-* Support Font Feature:
-* Support Expression Feature: https://github.com/thorvg/thorvg/issues/1640
-* Support Property Overriding Feature: https://github.com/thorvg/thorvg/issues/1808
-* Support Blendings Properties:
+### **Lottie Animation Support Enhancements**
+* **Font Feature:** Integration and support for font features in Lottie animations.
+* **Expression Feature:** Implementation of the expression feature, tracking progress at https://github.com/thorvg/thorvg/issues/1640
+* **Property Overriding:** Adding support for property overriding, detailed in https://github.com/thorvg/thorvg/issues/1808
+* **Blendings Properties:** Developing blending properties for richer animation effects.
 
-**WebGPU Raster**
-* Support WebGPU Raster Backend engine --- Working
-* https://github.com/thorvg/thorvg/issues/1479
+### **WebGPU Raster Backend Development**
+* Current Status: Actively working on the WebGPU Raster Backend engine.
+* Progress Tracking: Follow the development at https://github.com/thorvg/thorvg/issues/1479
 
-**Filters**
-* Blur / Drop Shadow / Inner Shadow
-* https://github.com/thorvg/thorvg/issues/374
+### **Filter Effects**
+* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters.
+* **Development Details:** See [Issue #374](https://github.com/thorvg/thorvg/issues/374) for more information.
 
-**Sw Raster**
-* Enhance SIMD(Neon / AVX) operations [v0.x]
-* https://github.com/thorvg/thorvg/issues/29
-* https://github.com/thorvg/thorvg/issues/30
+### **Software Raster Enhancements**
+* **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance.
+* **Relevant Issues:** See [Issue #29](https://github.com/thorvg/thorvg/issues/29) and [Issue #30](https://github.com/thorvg/thorvg/issues/30) for updates.
 
+### **Web Layer Improvements**
+* **Objective:** Focus on enhancing the capabilities and performance of the ThorVG Web Layer.
+
+### **Renderer(Core)**
+* **Task-Scheduling:** Improving task-scheduling performance for efficient rendering.
+* **Issue Reference:** Progress can be tracked at [Issue](https://github.com/thorvg/thorvg/issues/1493)
+
+### **TVG Window Layer**
+* **New Feature:** Implementing a window layer for ThorVG, as discussed in https://github.com/thorvg/thorvg/issues/1605
+
+**Community Collaboration**
+* Godot
+* dotlottie
+* LVGL
+* Unity (candidate)
+* Unreal (candidate)
 
 ![image](https://github.com/thorvg/thorvg/assets/3711518/bfb4fe57-812d-4a7b-90ec-a47e88d1a609)
 
