@@ -11,8 +11,7 @@
 * **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
 
 ### **GL Raster Backend Development**
-* **Current Status:** Actively working on the GL Raster Backend engine.
-* **Progress Tracking:** Follow the development at [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)
+* **Current Status:** Actively working on the GL Raster Backend engine. [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)
 
 ### **Software Raster Enhancements**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
