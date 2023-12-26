@@ -2,7 +2,7 @@
 * **Font Feature:** Integration and support for font features in Lottie animations.
 * **Expression Feature:** Implementation of the expression feature, tracking progress at https://github.com/thorvg/thorvg/issues/1640
 * **Property Overriding:** Adding support for property overriding, detailed in https://github.com/thorvg/thorvg/issues/1808
-* **Blendings Properties:** Developing blending properties for richer animation effects.
+* **Blendings Properties:** Developing blending properties for richer animation effects. (currently unstable and not-tested fully)
 
 ### **WebGPU Raster Backend Development**
 * Current Status: Actively working on the WebGPU Raster Backend engine.
