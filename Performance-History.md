@@ -1,5 +1,8 @@
 This just notes the current status of the performance profiling result in order that later we can compare the difference.
 
+2023.10.26
+![image](https://github.com/thorvg/thorvg/assets/3711518/3e3115ed-5941-48d9-92c8-4589f6aa59be)
+
 2021.07.22
 ![](https://user-images.githubusercontent.com/3711518/126607469-d2d08b9e-0595-4eee-8aab-e5e40da57e12.png)
 ![](https://user-images.githubusercontent.com/3711518/126611436-921567ec-496b-4e7f-bbbb-9f4b0f69b1f6.png)
