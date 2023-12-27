@@ -1,1 +1,60 @@
-TBD
+This document guides:
+- Local build step for [@thorvg/lottie-player](https://www.npmjs.com/package/@thorvg/lottie-player)
+- How to test web library
+
+### Generate WebAssembly code
+WASM build should be done before every build step, this step follows part of [Viewer Development Guide](https://github.com/thorvg/thorvg/wiki/ThorVG-Viewer-Development-Guide#generate-webassembly-code)
+
+```sh
+# Build WASM
+cd ./thorvg
+rm -rf ./build_wasm
+./wasm_build.sh {absolute path}/emsdk/
+```
+
+Please make sure following file is generated:
+- Emscripten module: `thorvg-wasm.js` (Single file, including glue-code & wasm)
+
+
+### Build web component
+
+```sh
+# Build library
+npm run build
+```
+You will have these files on `./dist` folder
+- `lottie-player.js` : web component for browser
+- `lottie-player.js.map` : source map
+- `lottie-player.esm.js` : web component for NPM (ECMAScript)
+- `lottie-player.esm.js.map` : source map
+- `lottie-player.cjs.js` : web component for NPM (CommonJS)
+- `lottie-player.cjs.js.map` : source map
+- `lottie-player.d.ts` : type declaration
+
+### Local test
+
+Build library with watch mode, then it automatically rebuilds when files changed.
+
+```sh
+# Build with watch mode
+npm run build:watch
+
+# Run local server to test (localhost:8080/example)
+npx http-server ./web
+```
+
+### Test with Frontend Frameworks
+
+Framework test might be needed so new update doesn't break library stability.
+
+You can replace to your own library path:
+```sh
+cd /path/to/any/npm-project
+npm uninstall @thorvg/lottie-player
+npm install /path/to/thorvg/web
+```
+
+Check these examples, we're strongly recommending to test with major frameworks:
+- [React](https://codesandbox.io/p/devbox/thorvg-lottieplayer-react-hkkrq3)
+- [VueJS](https://codesandbox.io/p/devbox/thorvg-lottieplayer-vue-758h3l)
+- [Svelte](https://codesandbox.io/p/devbox/thorvg-lottieplayer-svelte-xd4zp6)
