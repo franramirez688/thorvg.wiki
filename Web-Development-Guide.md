@@ -13,7 +13,7 @@ rm -rf ./build_wasm
 ```
 
 Please make sure following file is generated:
-- Emscripten module: `thorvg-wasm.js` (Single file, including glue-code & wasm)
+- thorvg-wasm.js (a single file that includes WebAssembly glue code)
 
 
 ### Build web component
