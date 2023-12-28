@@ -20,6 +20,9 @@ $ rm -rf ./build_wasm
 
 # Build ThorVG using Enscripten
 $ ./wasm_build.sh {absolute path}/emsdk/
+
+# Our recommendation option in wasm_build.sh is as follows.
+# meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="all, ttf_beta" -Dsavers="all" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
 ```
 * You will get following build results in build_wasm/src/wasm folder
   * ThorVG WebAssembly code: `thorvg-wasm.wasm`
