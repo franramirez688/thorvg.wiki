@@ -11,6 +11,10 @@ cd ./thorvg
 rm -rf ./build_wasm
 ./wasm_build.sh {absolute path}/emsdk/
 ```
+Note: Our recommendation for the wasm build is as follows. (Check ./wasm_build.sh)
+```
+meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="lottie, png, jpg, ttf_beta" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
+```
 
 Please make sure following file is generated:
 - thorvg-wasm.js (a single file that includes WebAssembly glue code)
