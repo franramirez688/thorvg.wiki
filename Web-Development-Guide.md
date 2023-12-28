@@ -17,20 +17,20 @@ Please make sure following file is generated:
 
 
 ### Instructions for Building the Web Component
-We can use [npm](https://www.npmjs.com/package/npm)package manager to build and package web components.
+We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
 
 ```sh
 # Build library
 npm run build
 ```
 You will have these files on `./dist` folder
-- `lottie-player.js` : web component for browser
-- `lottie-player.js.map` : source map
-- `lottie-player.esm.js` : web component for NPM (ECMAScript)
-- `lottie-player.esm.js.map` : source map
-- `lottie-player.cjs.js` : web component for NPM (CommonJS)
-- `lottie-player.cjs.js.map` : source map
-- `lottie-player.d.ts` : type declaration
+- `lottie-player.js` : web component for browsers
+- `lottie-player.js.map` : source map for lottie-player.js
+- `lottie-player.esm.js` : web component for NPM, using ECMAScript module format
+- `lottie-player.esm.js.map` : source map for lottie-player.esm.js
+- `lottie-player.cjs.js` : web component for NPM, using CommonJS module format
+- `lottie-player.cjs.js.map` : source map for lottie-player.cjs.js
+- `lottie-player.d.ts` : TypeScript type declaration file
 
 ### Local test
 
