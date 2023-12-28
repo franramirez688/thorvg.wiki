@@ -34,7 +34,7 @@ You will have these files on `./dist` folder
 
 ### Local test
 
-Build library with watch mode, then it automatically rebuilds when files changed.
+Build the library in watch mode, which will automatically rebuild it whenever files are changed.
 
 ```sh
 # Build with watch mode
@@ -46,16 +46,16 @@ npx http-server ./web
 
 ### Test with Frontend Frameworks
 
-Framework test might be needed so new update doesn't break library stability.
+Framework testing might be necessary to ensure that new updates do not compromise the library's stability.
 
-You can replace to your own library path:
+You can replace it with your own library path:
 ```sh
 cd /path/to/any/npm-project
 npm uninstall @thorvg/lottie-player
 npm install /path/to/thorvg/web
 ```
 
-Check these examples, we're strongly recommending to test with major frameworks:
+Check out these examples; we strongly recommend testing with major frameworks:
 - [React](https://codesandbox.io/p/devbox/thorvg-lottieplayer-react-hkkrq3)
 - [VueJS](https://codesandbox.io/p/devbox/thorvg-lottieplayer-vue-758h3l)
 - [Svelte](https://codesandbox.io/p/devbox/thorvg-lottieplayer-svelte-xd4zp6)
