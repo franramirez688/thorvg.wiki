@@ -16,7 +16,7 @@ Please make sure following file is generated:
 - thorvg-wasm.js (a single file that includes WebAssembly glue code)
 
 
-### Instructions for Building the Web Component
+### Instructions for building the web component
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
 
 ```sh
@@ -44,7 +44,7 @@ npm run build:watch
 npx http-server ./web
 ```
 
-### Testing Procedures with Frontend Frameworks
+### Testing procedures with frontend frameworks
 
 Framework testing might be necessary to ensure that new updates do not compromise the library's stability.
 
