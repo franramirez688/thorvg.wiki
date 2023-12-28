@@ -1,6 +1,6 @@
 This document provides guidance on:
-- Steps for Locally Building the @thorvg/lottie-player Web Library.
-- Methods for Testing the @thorvg/lottie-player Web Library.
+- Steps for locally Building the @thorvg/lottie-player web Library.
+- Methods for testing the @thorvg/lottie-player web library.
 
 ### Generate WebAssembly code
 WASM build should be done before every build step, this step follows part of [Viewer Development Guide](https://github.com/thorvg/thorvg/wiki/ThorVG-Viewer-Development-Guide#generate-webassembly-code)
