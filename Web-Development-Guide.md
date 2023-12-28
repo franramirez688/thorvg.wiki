@@ -1,6 +1,6 @@
-This document guides:
-- Local build step for [@thorvg/lottie-player](https://www.npmjs.com/package/@thorvg/lottie-player)
-- How to test web library
+This document provides guidance on:
+- Steps for Locally Building the @thorvg/lottie-player Web Library.
+- Methods for Testing the @thorvg/lottie-player Web Library.
 
 ### Generate WebAssembly code
 WASM build should be done before every build step, this step follows part of [Viewer Development Guide](https://github.com/thorvg/thorvg/wiki/ThorVG-Viewer-Development-Guide#generate-webassembly-code)
