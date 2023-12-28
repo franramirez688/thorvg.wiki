@@ -32,7 +32,7 @@ You will have these files on `./dist` folder
 - `lottie-player.cjs.js.map` : source map for lottie-player.cjs.js
 - `lottie-player.d.ts` : TypeScript type declaration file
 
-### Local test
+### Local testing procedures
 
 Build the library in watch mode, which will automatically rebuild it whenever files are changed.
 
@@ -44,7 +44,7 @@ npm run build:watch
 npx http-server ./web
 ```
 
-### Test with frontend frameworks
+### Testing Procedures with Frontend Frameworks
 
 Framework testing might be necessary to ensure that new updates do not compromise the library's stability.
 
