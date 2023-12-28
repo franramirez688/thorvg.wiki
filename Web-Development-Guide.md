@@ -44,7 +44,7 @@ npm run build:watch
 npx http-server ./web
 ```
 
-### Test with Frontend Frameworks
+### Test with frontend frameworks
 
 Framework testing might be necessary to ensure that new updates do not compromise the library's stability.
 
