@@ -17,6 +17,7 @@ Please make sure following file is generated:
 
 
 ### Instructions for Building the Web Component
+We can use [npm](https://www.npmjs.com/package/npm)package manager to build and package web components.
 
 ```sh
 # Build library
