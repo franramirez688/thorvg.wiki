@@ -47,7 +47,7 @@ Build the library in watch mode, which will automatically rebuild it whenever fi
 npm run build:watch
 
 # Run local server to test (localhost:8080/example)
-npx http-server ./web
+npx http-server .
 ```
 
 ### Testing procedures with frontend frameworks
