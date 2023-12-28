@@ -11,7 +11,7 @@ cd ./thorvg
 rm -rf ./build_wasm
 ./wasm_build.sh {absolute path}/emsdk/
 ```
-Note: Our recommendation for the wasm build is as follows. (See wasm_build.sh)
+Note: Our recommendation option for the wasm build in wasm_build.sh is as follows.
 ```
 meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="lottie, png, jpg, ttf_beta" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
 ```
