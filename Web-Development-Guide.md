@@ -23,7 +23,7 @@ Please make sure following file is generated:
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
 
 ```sh
-# Enter ThorVG web directory
+# Enter the ThorVG web directory
 cd ./web
 
 # Build library
