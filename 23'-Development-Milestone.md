@@ -37,4 +37,4 @@
 * https://github.com/thorvg/thorvg/issues/30
 
 
-![image](https://github.com/thorvg/thorvg/assets/3711518/de45c009-4330-478a-a621-e5218673ca5f)
+![image](https://github.com/thorvg/thorvg/assets/3711518/fadd8373-2971-490c-8906-e50672c737e2)
