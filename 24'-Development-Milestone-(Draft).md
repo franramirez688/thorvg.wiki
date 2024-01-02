@@ -6,7 +6,7 @@
 
 ### **Renderer Improvements**
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
-* **Optimization:** The retention of paint renderings, which functions similarly to a scene cache, is not performing as well as we expected. It requires a thorough review and optimization to enhance the animation performance.
+* **Retainable Paints:** The retention of paint renderings, which functions similarly to a scene cache, is not performing as well as we expected. It requires a thorough review and optimization to enhance the animation performance.
 
 ### **WebGPU Raster Backend Development**
 * **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
