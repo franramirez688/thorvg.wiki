@@ -11,5 +11,5 @@ $ninja -C builddir install test coverage-html
 ```
 
 Check the result:
-![image](https://github.com/thorvg/thorvg/assets/3711518/cc8c795c-ceb7-4155-803e-9904bcec531b)
-Last Update: 25/Sep/2023
+![image](https://github.com/thorvg/thorvg/assets/3711518/b96a2fb3-ee1b-4740-b62e-445056ae977d)
+Last Update: 02/Jan/2024
