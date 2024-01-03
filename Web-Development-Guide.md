@@ -12,7 +12,7 @@ rm -rf ./build_wasm
 ./wasm_build.sh {absolute path}/emsdk/
 
 # Our recommendation option in wasm_build.sh is as follows.
-# meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="lottie, png, jpg, ttf_beta" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
+# meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="lottie, png, jpg" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
 ```
 
 Please make sure following file is generated:
