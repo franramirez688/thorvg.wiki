@@ -1,6 +1,9 @@
 This notes the current status of the performance profiling results, enabling us to compare differences at a later stage. 
 The test used the Intel V-Tune.
 
+2024.01.18
+![shot-2024-01-18_19-03-36](https://github.com/thorvg/thorvg/assets/3711518/1d63bf12-8ece-4017-974f-e315ccd30d3e)
+
 2023.10.26
 ![image](https://github.com/thorvg/thorvg/assets/3711518/3e3115ed-5941-48d9-92c8-4589f6aa59be)
 
