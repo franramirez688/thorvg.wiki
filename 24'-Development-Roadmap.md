@@ -3,7 +3,7 @@
 * **Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)
 * **Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)
 * **Layer Effects:** Developing blending/filter properties for richer animation effects. (currently unstable and not-tested fully)
-* **Shape Modifiers:** Developing shape modifier feature (Merge, Round Corner, Offset, PuckerBloat, ZigZag)
+* **Shape Modifiers:** Developing the shape modifier feature (Merge, Round Corner, Offset, PuckerBloat, ZigZag)
 ***
 ### **SVG Feature Enhancements**
 * **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
