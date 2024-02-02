@@ -1,7 +1,7 @@
 ### **Lottie Animation Feature Enhancements**
 * **Text:** Integration and support for font features in Lottie animations.
 * **Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)
-* **Property Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)
+* **Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)
 * **Layer Effects:** Developing blending properties for richer animation effects. (currently unstable and not-tested fully)
 
 ### **Renderer Improvements**
