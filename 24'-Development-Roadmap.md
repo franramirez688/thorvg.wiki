@@ -26,7 +26,7 @@
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
 ***
-### **TVG Window Layer**
+### **TVG Window Port**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in [Issue #1605](https://github.com/thorvg/thorvg/issues/1605)
 ***
 ### **Test-Automation Enhancement**
