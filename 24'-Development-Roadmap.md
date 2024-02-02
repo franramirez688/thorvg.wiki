@@ -1,40 +1,40 @@
 ### **Lottie Animation Feature Enhancements**
-* **Text:** Integration and support for font features in Lottie animations.
+* **Text:** Integration and support for font features in Lottie animations.  --Completed--
 * **Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)
 * **Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)
 * **Layer Effects:** Developing blending properties for richer animation effects. (currently unstable and not-tested fully)
-
+***
 ### **SVG Feature Enhancements**
 * **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
-
+***
 ### **Renderer Improvements**
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 * **Retainable Paints:** The retention of paint renderings, which functions similarly to a scene cache, is not performing as well as we expected. It requires a thorough review and optimization to enhance the animation performance.
-
+***
 ### **WebGPU Raster Backend Development**
 * **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
-
+***
 ### **GL Raster Backend Development**
 * **Current Status:** Actively working on the GL Raster Backend engine. [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)
-
+***
 ### **Software Raster Enhancements**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
-
+***
 ### **Filter Effects**
 * **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters. [Issue #374](https://github.com/thorvg/thorvg/issues/374)
-
+***
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
-
+***
 ### **TVG Window Layer**
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in [Issue #1605](https://github.com/thorvg/thorvg/issues/1605)
-
+***
 ### **Test-Automation Enhancement**
 * Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
-
+***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
-
+***
 ### **Community Support**
 * Godot
 * dotlottie
