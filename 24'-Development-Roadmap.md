@@ -43,6 +43,6 @@
 * Unity (candidate)
 * Unreal (candidate)
 
-![image](https://github.com/thorvg/thorvg/assets/3711518/4893e11f-a892-4d77-9937-36a2648df6bc)
+![image](https://github.com/thorvg/thorvg/assets/3711518/c08fc38d-a4ee-4cc8-8e0f-9e5d8b07d51b)
 
 ***
