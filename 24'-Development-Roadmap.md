@@ -35,13 +35,6 @@
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
-***
-### **Community Support**
-* Godot
-* dotlottie
-* LVGL
-* Unity (candidate)
-* Unreal (candidate)
 
 ![image](https://github.com/thorvg/thorvg/assets/3711518/c08fc38d-a4ee-4cc8-8e0f-9e5d8b07d51b)
 
