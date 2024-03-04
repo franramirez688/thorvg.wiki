@@ -1,7 +1,7 @@
 ### **Lottie Animation Feature Enhancements**
-* **Text:** Integration and support for font features in Lottie animations.  --Completed--
+* ~~**Text:** Integration and support for font features in Lottie animations.~~  --Completed--
+* ~~**Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)~~  --Completed--
 * **Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)
-* **Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)
 * **Layer Effects:** Developing blending/filter properties for richer animation effects. (currently unstable and not-tested fully)
 * **Shape Modifiers:** Developing the shape modifier feature (Merge, Round Corner, Offset, PuckerBloat, ZigZag)
 ***
@@ -35,7 +35,5 @@
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
-
-![image](https://github.com/thorvg/thorvg/assets/3711518/e654f464-048b-4332-8b3c-bce470c64f8c)
-
 ***
+![image](https://github.com/thorvg/thorvg/assets/3711518/e654f464-048b-4332-8b3c-bce470c64f8c)
