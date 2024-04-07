@@ -8,7 +8,7 @@ $ git push
 ```
 2. Once done, one can update the thorvg package. For example, if the new thorvg version is 0.13.1.
 ```
-$ git checkout thorvg-v0.13.1
+$ git checkout -b thorvg-v0.13.1
 ```
 3. Edit `mingw-w64-thorvg/PKGBUILD`:
 > * Change the `pkgver` value line 6 with the new version: `pkgver=0.13.1`.
