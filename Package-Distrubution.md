@@ -40,13 +40,13 @@ $ git checkout -b thorvg-v0.13.1
 ```
 $ cd ports/thorvg
 ```
-3. Modify vcpkg.json and portfile.cmake
-> In the `vcpkg.json` file, change the `version` value to the new version: `0.13.1`
+3. Modify `vcpkg.json`
+> Change the `version` value to the new version: `0.13.1`
 > ```
 > "version": "0.13.1"
 > ```
-> In the `portfile.cmake` file, change the `SHA512` value to the new SHA512 
-> Before making changes, I need to know the SHA512 of the branch. 
+4. Modify `portfile.cmake`
+> Change the `SHA512` value to the new SHA512. You can figure out the SHA512 of the branch. 
 > ```
 > vcpkg install thorvg
 > ```
