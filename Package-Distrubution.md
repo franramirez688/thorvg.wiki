@@ -61,7 +61,7 @@ $ cd ports/thorvg
 > Actual hash: > 256a1d717d088af458729c2eb1a11c47b845206247fb1b93d783c8418fcb3843391e7d821ec97189c72c0d15d2e572156c307996c76fa4ac3444899e4283e192
 > ```
 > Modify `portfile.cmake`, replace the `SHA512` value in `vcpkg_from_github` with the `Actual hash` value in the error message.
-5. Lastly,
+5. Follow the instructions to push the PR and wait for the vcpkg maintainers' review.
 ```
 $ git add * 
 $ git commit -m "[thorvg] update to 0.13.1"
@@ -69,4 +69,3 @@ $ vcpkg x-add-version --all
 $ git add *
 $ git commit -m "[thorvg] baseline"
 ```
-6. Follow the instructions to push the PR and wait for the vcpkg maintainers' review.
