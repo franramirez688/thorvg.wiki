@@ -36,7 +36,7 @@ $ git clone https://github.com/your-username/vcpkg.git
 $ cd vcpkg
 $ git checkout -b thorvg-v0.13.1
 ```
-2. Move to the ports/thorvg folder
+2. Move to the `ports/thorvg` folder.
 ```
 $ cd ports/thorvg
 ```
