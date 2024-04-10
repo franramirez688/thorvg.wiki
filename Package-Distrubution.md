@@ -40,17 +40,17 @@ $ git checkout -b thorvg-v0.13.1
 ```
 $ cd ports/thorvg
 ```
-3. Modify `vcpkg.json`
+3. Update `vcpkg.json`
 > Change the `version` value to the new version: `0.13.1`
 > ```
 > "version": "0.13.1"
 > ```
-4. Modify `portfile.cmake`
-> Change the `SHA512` value to the new SHA512. You can figure out the SHA512 of the branch. 
+4. Update `portfile.cmake`
+> Figure out a new SHA512 value first. In the vcpkg folder,
 > ```
-> vcpkg install thorvg
+> $./vcpkg install thorvg
 > ```
-> Then, a hash error occurs as follows
+> You might encounter a hash error as follows:
 > ```
 > 2c0d15d2e572156c307996c76fa4ac3444899e4283e192
 > error: Failed to download from mirror set
@@ -60,8 +60,8 @@ $ cd ports/thorvg
 > Expected hash: > 256a1d717d088af458729c2eb1a11c47b845206247fb1b93d783c8418fcb3843391e7d821ec97189c72c0d15d2e572156c307996c76fa4ac3444899e4283e193
 > Actual hash: > 256a1d717d088af458729c2eb1a11c47b845206247fb1b93d783c8418fcb3843391e7d821ec97189c72c0d15d2e572156c307996c76fa4ac3444899e4283e192
 > ```
-> In the portfile.cmake, change the SHA512 value in vcpkg_from_github to the actual value.
-4. If it's successful,
+> Modify ports/thorvg/portfile.cmake, replace the SHA512 value in `vcpkg_from_github` with the Actual hash value in the error message.
+5. Lastly,
 ```
 $ git add * 
 $ git commit -m "[thorvg] update to 0.13.1"
@@ -69,4 +69,4 @@ $ vcpkg x-add-version --all
 $ git add *
 $ git commit -m "[thorvg] baseline"
 ```
-5. Follow the instructions to push the PR and wait for the vcpkg maintainers' review.
+6. Follow the instructions to push the PR and wait for the vcpkg maintainers' review.
